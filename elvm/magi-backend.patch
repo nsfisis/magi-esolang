@@ -54,7 +54,7 @@ index 0000000..bb52468
 +// MAGI backend.
 +//
 +// MAGI is a stack language run by three machines that vote on the next
-+// program counter (see remarks.markdown of the entry this backend belongs
++// program counter (see README.md of the entry this backend belongs
 +// to). Writing the raw two-column source by hand is impractical, so this
 +// backend emits "MAGI assembly" (.masm): one instruction per line for a
 +// plain stack machine whose three copies are kept in lockstep. tools/asm.rb

@@ -6,7 +6,7 @@
 #                (default 6; larger gives shorter code but is slower)
 #
 # Expands the source so that the three stacks always stay the same, and prints it in
-# the standard notation. The assembly language is described in remarks.markdown.
+# the standard notation. The assembly language is described in README.md.
 
 require_relative "_magi"
 require_relative "_scheduler"
