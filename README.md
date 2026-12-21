@@ -139,6 +139,8 @@ Note that each machine has its own read position.
 * `samples/hello.magi`
     * Hello, World
     * Written in a dedicated assembly language and converted by the assembler described below
+* `samples/hello_short.magi`
+    * A shorter Hello, World (556 symbols), found by brute-force search
 * `samples/fizzbuzz.magi`
     * FizzBuzz from 1 to 100
     * Written in a dedicated assembly language and converted by the assembler described below

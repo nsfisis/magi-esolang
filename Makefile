@@ -38,6 +38,7 @@ $(ELVM_DIR)/.magi-patch-applied: elvm/magi-backend.patch
 
 test: all
 	./magi samples/hello.magi                     | diff -q samples/hello.out -
+	./magi samples/hello_short.magi               | diff -q samples/hello.out -
 	./magi samples/fizzbuzz.magi                  | diff -q samples/fizzbuzz.out -
 	./magi samples/bf.magi < samples/hello.bf     | diff -q samples/bf.out -
 	./magi samples/magi.magi < samples/hello.magi | diff -q samples/hello.out -
