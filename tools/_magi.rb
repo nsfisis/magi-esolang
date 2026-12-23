@@ -9,7 +9,7 @@ module Magi
   # Format MAGI program
   def self.format(program)
     text = program.map { |m, b| ALPHABET_M[m] + ALPHABET_B[b] }.join
-    text.scan(/.{1,64}/).map { "#{it}\n" }.join
+    text.scan(/.{1,64}/).map { |it| "#{it}\n" }.join
   end
 
   # Perform ROT
